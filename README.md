@@ -13,7 +13,7 @@ $$
 $$
 for a boundary point reaching radius $n$ in the free half-plane. The upper bound leaves room for slowly varying corrections. Compare [Duminil-Copin, Manolescu and Tassion, Question 1](https://arxiv.org/pdf/2007.14707#page=9).
 
-A further estimate gives a lower bound of order $1/(\log n)^2$ for the free crossing probability along an unbounded sequence of sizes. We obtain a product formula up to constants for the probability of connecting any fixed number of specified sites in the middle half of one free side, uniform over the spacings. In particular we relate all positive contact moments and the expected number of pivotal bonds to the same sum of boundary arm probabilities. The identity
+We also estimate the free crossing probability from **both sides** by the square of a ratio of boundary arm probabilities summed over scales. This gives a lower bound of order $1/(\log n)^2$ along an unbounded sequence of sizes. We obtain a product formula up to constants for the probability of connecting any fixed number of specified sites in the middle half of one free side, uniform over the spacings. In particular we relate all positive contact moments and the expected number of pivotal bonds to the same sum of boundary arm probabilities. The identity
 $$
  E[X_x\mid T_A]=4+2E[K\mid T_A]
 $$
@@ -29,6 +29,7 @@ is exact for any nonempty set $A$ of boundary marks in a free rectangle. Here $T
 6. [Arm profile](profile.md) proves the logarithmic subsequence and a comparison across three scales.
 7. [Pivotal bonds](pivots.md) proves the exact identity and estimates the conditional mean for the midpoints.
 8. [Arbitrary spacings](tree.md) proves the product formula and the conditional contact moment estimates.
+9. [Two-sided crossing estimate](sharp.md) uses the leftmost crossing and two wired comparisons to match the lower bound in step 6.
 
 The proofs are analytic. An optional Python 3.11 check enumerates all bond configurations at side lengths one and two, including every nonempty choice of boundary marks for the pivotal identity. Under the repository root run
 
