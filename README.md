@@ -29,7 +29,7 @@ is exact for any nonempty set $A$ of boundary marks in a free rectangle. Here $T
 6. [Arm profile](profile.md) proves the logarithmic subsequence and a comparison across three scales.
 7. [Pivotal bonds](pivots.md) proves the exact identity and estimates the conditional mean for the midpoints.
 8. [Arbitrary spacings](tree.md) proves the product formula and the conditional contact moment estimates.
-9. [Two-sided crossing estimate](sharp.md) uses the leftmost crossing and two wired comparisons to match the lower bound in step 6.
+9. [Two-sided crossing estimate](sharp.md) uses the leftmost crossing and two wired comparisons to match the lower bound in step 6. Section 5 gives all positive moments of the number of connected opposite-side pairs conditional on a crossing in the free dyadic square, and asymptotic uniqueness of the crossing cluster under that condition.
 
 The proofs are analytic. An optional Python 3.11 check enumerates all bond configurations at side lengths one and two, including every nonempty choice of boundary marks for the pivotal identity. Under the repository root run
 

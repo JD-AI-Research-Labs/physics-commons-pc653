@@ -46,3 +46,24 @@ $$
            \ \ge\ \log(j+1)-O(1).                                \tag{C3}
 $$
 Indeed $Q_i/S_i\le 2/3$ for $i\ge1$ since $Q_i\le2Q_{i-1}$, so $\log(S_i/S_{i-1})=-\log(1-Q_i/S_i)$ is comparable to $Q_i/S_i$. Sum (C1) after taking square roots and use [(7)](arms.md). The sum in (C3) is also $o(j)$ by (8). Combining (C1) with [the pivotal estimate](pivots.md) relates the conditional mean number of pivotal bonds for opposite midpoints in the free dyadic square to $Q_j/\sqrt{b_j}$ up to constant factors.
+
+## 5. Contacts conditional on a crossing
+
+Return to the original free square at $n=2^j$. Let $B$ be the event of a vertical crossing, and $Z$ now the number of connected bottom-top pairs there. For each fixed $a>0$,
+$$
+                       E[Z^a\mid B]\asymp_a S_j^{2a}.             \tag{C4}
+$$
+In addition, conditional on $B$ the probability of more than one distinct vertically crossing cluster tends to zero.
+
+Indeed $E Z\asymp Q_j^2$. The upper bound is as in §3 and the lower bound follows by using points in the middle halves of the two sides. Each pair can be joined with probability at least $c p(n)^2$ via two paths to an interior target and a surrounding circuit as in [P2](pivots.md). Thus (C1) gives (C4) at order one.
+
+For an integer $k\ge1$ expand $Z^k$, partitioning the $k$ pairs according to their distinct open clusters. For prescribed endpoints, the probability of a specified partition with all pairs connected is bounded above by the product over blocks of the probabilities that all endpoints in each block belong to one cluster. To see this, expose the entire cluster of the first vertex. It must contain all vertices of its block and none of any other block. The remaining graph has free boundary conditions by the spatial Markov property. By induction on that graph one can bound the probability of the remaining prescribed partition by the product of its individual block connection probabilities there. Each factor is increasing and hence bounded by its counterpart in the full square. This also handles repeated vertices.
+
+Sum each block of $b$ pairs separately. By the spanning tree upper bound and the insertion estimate of [tree §4](tree.md) its sum costs at most $C_k Q_j^2 S_j^{2b-2}$. Indeed sum out the last $2b-2$ endpoints first, allowing the entire boundary for each. The two remaining points have distance $n$, hence tree weight $p(n)^2$, and there are $(n+1)^2$ choices. Consequently a partition with $l\ge1$ blocks contributes at most
+$$
+                  C'_k S_j^{2k}(Q_j/S_j)^{2l}
+                       \le C'_k S_j^{2k}(Q_j/S_j)^2.
+$$
+Sum over partitions and divide by (C1). The integer upper estimates give the others by Hölder. The first and second conditional moments give a constant lower bound on the conditional probability of $Z\ge c S_j^2$ by Paley–Zygmund, proving the lower bounds.
+
+Finally expose whole clusters from the bottom in a fixed order, skipping previously exposed sites, up to and including the first one reaching the top. On success the remaining graph is free and the chance of a further crossing is at most $\Pr(B)$ by enlargement. This tends to zero by [(8)](crossing.md), proving the last assertion.
